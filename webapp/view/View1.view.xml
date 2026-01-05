@@ -1,0 +1,26 @@
+<mvc:View
+    controllerName="digitalsignaturensp.digitalsignatureapp.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page title="Digital Signature Pad">
+        <content>
+            <VBox class="sapUiSmallMargin">
+
+                <Text text="Draw your signature below:" />
+
+                <!-- Placeholder container -->
+                <VBox id="signatureContainer"
+                      width="420px"
+                      height="220px"
+                      class="sapUiSmallMargin" />
+
+                <HBox class="sapUiSmallMarginTop" justifyContent="Center">
+                    <Button text="Clear" press="onClear"/>
+                    <Button text="Download" type="Emphasized" press="onDownload"/>
+                </HBox>
+
+            </VBox>
+        </content>
+    </Page>
+</mvc:View>
